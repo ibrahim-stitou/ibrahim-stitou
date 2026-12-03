@@ -1,12 +1,4 @@
-<div align="center">
 
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ibrahimstitou)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:stitou.brahim.stitou@gmail.com)
-[![AWS](https://img.shields.io/badge/AWS_Certified-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)](#)
-![Profile Views](https://komarev.com/ghpvc/?username=ibrahim-stitou&color=00D9FF&style=for-the-badge&label=VIEWS)
-
-</div>
 
 ---
 
