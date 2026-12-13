@@ -13,7 +13,7 @@ location    : Tangier, Morocco 🇲🇦
 school      : ENSI Tanger — Génie Informatique (AI & Data)
 experience  : 2 years · multiple platforms in production
 availability: February 2027 — PFE Internship
-portfolio   : https://ibrahim-stitou.vercel.app/en/
+portfolio   : <a href='https://ibrahim-stitou.vercel.app/en/'/>
 ```
 
 <br clear="right"/>
