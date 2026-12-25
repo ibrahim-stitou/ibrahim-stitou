@@ -1,4 +1,13 @@
+<a href="https://ibrahim-stitou.vercel.app/en/#film">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/ibrahim-stitou/ibrahim-stitou/main/assets/film-still.webp">
+    <img width="100%" src="https://raw.githubusercontent.com/ibrahim-stitou/ibrahim-stitou/main/assets/film.webp" alt="Watch my presentation film (1:31): one cloud of 40,000 points draws my portrait, my studies, my experience and my projects">
+  </picture>
+</a>
 
+<p align="center">
+  <i>Every life is a dataset.</i> This is mine, in 91 seconds and 40,000 points · <a href="https://ibrahim-stitou.vercel.app/en/#film">Watch in English</a> · <a href="https://ibrahim-stitou.vercel.app/#film">Voir en français</a>
+</p>
 
 ---
 
